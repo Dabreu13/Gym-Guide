@@ -1,7 +1,7 @@
-// Recomp v4.1: self-contained shell, scoped to its GitHub Pages project.
+// Recomp v4.2: self-contained shell, scoped to its GitHub Pages project.
 const ROOT = self.registration.scope;
 const PREFIX = 'recomp-shell:' + ROOT + ':';
-const CACHE = PREFIX + '520b74dbd937';
+const CACHE = PREFIX + 'e3bda910023e';
 const SHELL = new URL('index.html', ROOT).href;
 const ASSETS = ['index.html','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png'].map(path => new URL(path, ROOT).href);
 self.addEventListener('install', event => {
